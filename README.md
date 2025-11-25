@@ -31,19 +31,33 @@ En Windows 11 también debes conceder permiso a la app para “controlar el disp
 
 ### Empaquetado portable
 
-Para generar un `.exe` sin instalación:
+Hay un script listo para Windows (`build_exe.bat`) que automatiza la creación del `.exe`:
 
-```
-pip install pyinstaller
-pyinstaller backend/main.py --onefile --name AutoHistorias
-```
+1. Abre PowerShell en la carpeta del proyecto.
+2. Ejecuta `.\build_exe.bat`.
+3. El script crea (si hace falta) un entorno virtual, instala dependencias y lanza PyInstaller con los assets necesarios (`frontend`).
+4. El ejecutable final se copia a `dist/AutoHistorias_portable/AutoHistorias.exe` junto con el README y `requirements.txt`.
 
-El ejecutable resultante usa los recursos embebidos (frontend estático, plantillas y scripts) y puede distribuirse tal cual sin instalador. Si prefieres AppInstaller/MSIX o integración con Tauri/Electron, la lógica Python permanece igual; solo cambia el contenedor.
+**Notas**:
+- Al correr el `.exe`, las grabaciones y logs se guardan en `%APPDATA%\AutoHistorias\recordings` y `%APPDATA%\AutoHistorias\logs`.
+- Sube tu Excel `Historias_Clinicas_a_descargar.xlsx` desde la interfaz y el backend lo almacenará también en `%APPDATA%\AutoHistorias`.
+- Si PyInstaller no está en el PATH, el script ya lo instala dentro del entorno virtual.
 
 ### Ayuda y soporte
 
 - Botón **Ayuda** en la UI: abre un modal con los pasos anteriores y consejos de estabilidad (fijar resolución, usar accesos rápidos).
-- Logs: cada ejecución guarda un registro en `data/logs/automation.log`.
+- Logs: cada ejecución guarda un registro en `%APPDATA%\AutoHistorias\logs\automation.log` (en desarrollo, `data/logs/automation.log`).
 - Configuración: variables clave (tiempos de espera, atajos) están en `backend/config.py`.
 
 Para dudas o ampliaciones (por ejemplo, usar reconocimiento visual, añadir validaciones o scheduling), actualiza este README o abre un issue en tu control de versiones.
+
+### Ejemplo completo (Windows 11)
+
+1. Clona o descarga esta carpeta y descomprimirla en `C:\AutoHistorias`.
+2. En PowerShell: `cd C:\AutoHistorias` y ejecuta `.\build_exe.bat`.
+3. Abre `dist\AutoHistorias_portable\AutoHistorias.exe`. Windows pedirá permiso para controlar teclado/ratón; concédelo.
+4. Desde el panel web:
+   - Pulsa **Iniciar grabación**, realiza la secuencia y detén.
+   - Sube tu archivo `Historias_Clinicas_a_descargar.xlsx` con la columna `NHC`.
+   - Selecciona la grabación y pulsa **Lanzar bucle**.
+5. Los PDFs descargados quedarán en la carpeta de descargas que uses durante la grabación; las grabaciones quedan disponibles para reutilizarse en `%APPDATA%\AutoHistorias\recordings`.
