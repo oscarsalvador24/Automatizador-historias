@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Auto Historias Clínicas</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Auto Historias Clínicas</h1>
+    <button id="help-button">Ayuda</button>
+  </header>
+
+  <section class="card">
+    <h2>Estado</h2>
+    <div id="status-panel">
+      <p>Cargando...</p>
+    </div>
+    <button id="refresh-status">Actualizar estado</button>
+  </section>
+
+  <section class="card">
+    <h2>Grabación de pasos</h2>
+    <label>
+      Nombre de la grabación
+      <input type="text" id="recording-name" placeholder="ultima_grabacion" />
+    </label>
+    <div class="actions">
+      <button id="start-recording">Iniciar grabación</button>
+      <button id="stop-recording" class="danger">Detener y guardar</button>
+    </div>
+    <pre id="last-recording"></pre>
+  </section>
+
+  <section class="card">
+    <h2>Excel `Historias_Clinicas_a_descargar.xlsx`</h2>
+    <form id="excel-form">
+      <input type="file" id="excel-file" accept=".xlsx" required />
+      <button type="submit">Subir Excel</button>
+    </form>
+    <p id="excel-info"></p>
+  </section>
+
+  <section class="card">
+    <h2>Automatización</h2>
+    <label>
+      Selecciona la grabación
+      <select id="recording-select"></select>
+    </label>
+    <label>
+      Límite opcional de filas
+      <input type="number" id="limit-input" min="1" />
+    </label>
+    <button id="run-automation" class="primary">Lanzar bucle</button>
+    <p id="run-feedback"></p>
+  </section>
+
+  <div id="help-modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="close-help">&times;</button>
+      <h3>Guía rápida</h3>
+      <ol>
+        <li>Abre el navegador/EMR que vayas a automatizar y colócalo en primer plano.</li>
+        <li>Pulsa <strong>Iniciar grabación</strong> y realiza toda la secuencia (copiar NHC, navegar, descargar PDF).</li>
+        <li>Cuando termines, pulsa <strong>Detener y guardar</strong>. Edita el paso que introduce el NHC para que contenga el marcador <code>{NHC}</code> si no lo escribiste así.</li>
+        <li>Sube el Excel <code>Historias_Clinicas_a_descargar.xlsx</code> y revisa cuántos registros detecta.</li>
+        <li>Selecciona la grabación y pulsa <strong>Lanzar bucle</strong>. El backend repetirá los pasos por cada NHC.</li>
+      </ol>
+      <p class="tip">Consejo: fija la ventana del navegador con <kbd>Win</kbd> + flechas y desactiva el salvapantallas para evitar desalineaciones en los clics.</p>
+    </div>
+  </div>
+
+  <script src="/assets/app.js" type="module"></script>
+</body>
+
+</html>
