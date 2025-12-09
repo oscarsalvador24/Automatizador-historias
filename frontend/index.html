@@ -23,6 +23,18 @@
 
   <section class="card">
     <h2>Grabación de pasos</h2>
+    <div class="keyboard-shortcuts">
+      <p><strong>⌨️ Atajos de teclado:</strong></p>
+      <ul>
+        <li><kbd>Ctrl</kbd> + <kbd>G</kbd> o <kbd>Ctrl</kbd> + <kbd>R</kbd> → Iniciar grabación</li>
+        <li><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>I</kbd> → <strong>Grabar siguiente acción</strong> (luego presiona tecla o click)</li>
+        <li><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> → <strong>Grabar posición del ratón</strong> (sin acción)</li>
+        <li><kbd>Ctrl</kbd> + <kbd>F</kbd> → Detener y guardar grabación</li>
+        <li><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>B</kbd> → <strong>Iniciar bucle automático</strong></li>
+        <li><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd> → Detener bucle en ejecución</li>
+      </ul>
+      <p class="tip"><strong>💡 Método de grabación manual:</strong> Presiona <kbd>Ctrl+Alt+I</kbd> para activar "modo espera", luego haz una acción (click, tecla, etc.) y se grabará automáticamente. Para solo marcar una posición sin acción, usa <kbd>Ctrl+Alt+M</kbd>.</p>
+    </div>
     <label>
       Nombre de la grabación
       <input type="text" id="recording-name" placeholder="ultima_grabacion" />
@@ -32,6 +44,23 @@
       <button id="stop-recording" class="danger">Detener y guardar</button>
     </div>
     <pre id="last-recording"></pre>
+  </section>
+
+  <section class="card">
+    <h2>Editar grabación</h2>
+    <label>
+      Selecciona grabación para editar
+      <select id="edit-recording-select"></select>
+    </label>
+    <button id="load-recording-btn">Cargar acciones</button>
+    <div id="actions-container" class="hidden">
+      <h3>Acciones grabadas (<span id="actions-count">0</span>)</h3>
+      <p class="tip">Marca las acciones que deseas eliminar y presiona "Eliminar seleccionadas". Usa "Añadir delay" para insertar tiempos de espera.</p>
+      <div id="actions-list"></div>
+      <div class="actions">
+        <button id="delete-selected-actions" class="danger">Eliminar acciones seleccionadas</button>
+      </div>
+    </div>
   </section>
 
   <section class="card">
@@ -53,7 +82,10 @@
       Límite opcional de filas
       <input type="number" id="limit-input" min="1" />
     </label>
-    <button id="run-automation" class="primary">Lanzar bucle</button>
+    <div class="actions">
+      <button id="run-automation" class="primary">Lanzar bucle</button>
+      <button id="stop-automation" class="danger">Detener bucle</button>
+    </div>
     <p id="run-feedback"></p>
   </section>
 
@@ -63,11 +95,30 @@
       <h3>Guía rápida</h3>
       <ol>
         <li>Abre el navegador/EMR que vayas a automatizar y colócalo en primer plano.</li>
-        <li>Pulsa <strong>Iniciar grabación</strong> y realiza toda la secuencia (copiar NHC, navegar, descargar PDF).</li>
-        <li>Cuando termines, pulsa <strong>Detener y guardar</strong>. Edita el paso que introduce el NHC para que contenga el marcador <code>{NHC}</code> si no lo escribiste así.</li>
+        <li>Pulsa <strong>Iniciar grabación</strong> (o <kbd>Ctrl+G</kbd> / <kbd>Ctrl+R</kbd>).</li>
+        <li><strong>Grabar acciones manualmente:</strong>
+          <ul>
+            <li>Presiona <kbd>Ctrl+Alt+M</kbd> para grabar la posición actual del ratón (sin acción).</li>
+            <li>Presiona <kbd>Ctrl+Alt+I</kbd> para activar "modo espera", luego haz una acción (click, tecla, etc.) y se grabará automáticamente.</li>
+            <li>Repite para cada paso de tu automatización.</li>
+          </ul>
+        </li>
+        <li>Cuando termines, pulsa <strong>Detener y guardar</strong> (o <kbd>Ctrl+F</kbd>).</li>
+        <li>Ve a "Editar grabación" para revisar, eliminar acciones innecesarias o añadir delays (tiempos de espera) entre acciones.</li>
         <li>Sube el Excel <code>Historias_Clinicas_a_descargar.xlsx</code> y revisa cuántos registros detecta.</li>
-        <li>Selecciona la grabación y pulsa <strong>Lanzar bucle</strong>. El backend repetirá los pasos por cada NHC.</li>
+        <li>Selecciona la grabación y pulsa <strong>Lanzar bucle</strong> (o usa <kbd>Ctrl+Alt+B</kbd>). El backend repetirá los pasos por cada NHC, copiando cada NHC al portapapeles automáticamente.</li>
+        <li>Si necesitas detener el bucle, usa <kbd>Ctrl+Shift+F</kbd> o el botón "Detener bucle".</li>
       </ol>
+      <p class="tip"><strong>Atajos de teclado globales:</strong></p>
+      <ul class="tip">
+        <li><kbd>Ctrl+G</kbd> o <kbd>Ctrl+R</kbd>: Iniciar grabación</li>
+        <li><kbd>Ctrl+Alt+I</kbd>: Grabar siguiente acción (luego presiona tecla o click)</li>
+        <li><kbd>Ctrl+Alt+M</kbd>: Grabar posición del ratón (sin acción)</li>
+        <li><kbd>Ctrl+F</kbd>: Detener y guardar grabación</li>
+        <li><kbd>Ctrl+Alt+B</kbd>: Iniciar bucle automático (usa última grabación + Excel)</li>
+        <li><kbd>Ctrl+Shift+F</kbd>: Detener bucle de reproducción</li>
+      </ul>
+      <p class="tip"><strong>Ventajas del método manual:</strong> Control total sobre qué se graba. Solo las acciones que marcas explícitamente se guardan. Puedes añadir delays manualmente en el editor si es necesario.</p>
       <p class="tip">Consejo: fija la ventana del navegador con <kbd>Win</kbd> + flechas y desactiva el salvapantallas para evitar desalineaciones en los clics.</p>
     </div>
   </div>

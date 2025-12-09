@@ -102,3 +102,85 @@ pre {
   border-left: 4px solid #2563eb;
   border-radius: 8px;
 }
+
+.keyboard-shortcuts {
+  background: #fef3c7;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #f59e0b;
+}
+
+.keyboard-shortcuts ul {
+  margin: 0.5rem 0 0 0;
+  padding-left: 1.5rem;
+}
+
+.keyboard-shortcuts li {
+  margin: 0.3rem 0;
+}
+
+kbd {
+  background: #334155;
+  color: #fff;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-family: monospace;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.actions {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.action-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem;
+  background: #f8fafc;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  border: 1px solid #e2e8f0;
+}
+
+.action-item:hover {
+  background: #f1f5f9;
+}
+
+.action-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.action-item label {
+  margin: 0;
+  cursor: pointer;
+  flex: 1;
+  font-family: monospace;
+  font-size: 0.9rem;
+}
+
+.action-item .small-button {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.85rem;
+  margin-left: auto;
+  background: #64748b;
+}
+
+.action-item .small-button:hover {
+  background: #475569;
+}
+
+#actions-list {
+  max-height: 400px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.5rem;
+}

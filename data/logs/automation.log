@@ -1,0 +1,778 @@
+2025-11-27 19:10:26.252 | INFO     | automation.recorder:start:38 - Grabación iniciada: test
+2025-11-27 19:10:26.252 | INFO     | automation.recorder:start:38 - Grabación iniciada: test
+2025-11-27 19:10:37.145 | INFO     | automation.recorder:stop:55 - Grabación detenida: test
+2025-11-27 19:10:37.145 | INFO     | automation.recorder:stop:55 - Grabación detenida: test
+2025-11-27 19:12:42.517 | INFO     | backend.main:run_batch:123 - Iteración 1 / 2 → NHC 111
+2025-11-27 19:12:42.517 | INFO     | backend.main:run_batch:123 - Iteración 1 / 2 → NHC 111
+2025-11-27 19:12:42.518 | INFO     | automation.player:play:35 - Ejecutando grabación 'test'
+2025-11-27 19:12:42.518 | INFO     | automation.player:play:35 - Ejecutando grabación 'test'
+2025-11-27 19:15:27.478 | INFO     | backend.main:run_batch:123 - Iteración 2 / 2 → NHC 222
+2025-11-27 19:15:27.478 | INFO     | backend.main:run_batch:123 - Iteración 2 / 2 → NHC 222
+2025-11-27 19:15:27.480 | INFO     | automation.player:play:35 - Ejecutando grabación 'test'
+2025-11-27 19:15:27.480 | INFO     | automation.player:play:35 - Ejecutando grabación 'test'
+2025-11-27 19:43:00.962 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 19:43:00.963 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 19:43:00.963 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 19:43:03.183 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 19:43:03.184 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 19:43:03.185 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 19:43:03.363 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 19:43:03.363 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 19:43:03.364 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 19:43:03.364 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 19:43:03.365 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 19:43:03.365 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 19:43:03.388 | INFO     | automation.hotkeys:start:46 - HotkeyManager iniciado con atajos globales
+2025-11-27 19:43:03.388 | INFO     | automation.hotkeys:start:46 - HotkeyManager iniciado con atajos globales
+2025-11-27 19:43:03.389 | INFO     | backend.main:startup_event:84 - ✨ Atajos de teclado habilitados:
+2025-11-27 19:43:03.389 | INFO     | backend.main:startup_event:84 - ✨ Atajos de teclado habilitados:
+2025-11-27 19:43:03.390 | INFO     | backend.main:startup_event:85 -    Ctrl+G        → Iniciar grabación
+2025-11-27 19:43:03.390 | INFO     | backend.main:startup_event:85 -    Ctrl+G        → Iniciar grabación
+2025-11-27 19:43:03.391 | INFO     | backend.main:startup_event:86 -    Ctrl+F        → Detener grabación
+2025-11-27 19:43:03.391 | INFO     | backend.main:startup_event:86 -    Ctrl+F        → Detener grabación
+2025-11-27 19:43:03.392 | INFO     | backend.main:startup_event:87 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-27 19:43:03.392 | INFO     | backend.main:startup_event:87 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-27 19:56:34.211 | INFO     | automation.recorder:start:38 - Grabación iniciada: ultima_grabacion
+2025-11-27 19:56:34.211 | INFO     | automation.recorder:start:38 - Grabación iniciada: ultima_grabacion
+2025-11-27 19:56:34.212 | INFO     | backend.main:_hotkey_start_recording:47 - 🎙️  Grabación iniciada con atajo: ultima_grabacion
+2025-11-27 19:56:34.212 | INFO     | backend.main:_hotkey_start_recording:47 - 🎙️  Grabación iniciada con atajo: ultima_grabacion
+2025-11-27 19:56:34.406 | INFO     | automation.hotkeys:stop:57 - HotkeyManager detenido
+2025-11-27 19:56:34.406 | INFO     | automation.hotkeys:stop:57 - HotkeyManager detenido
+2025-11-27 19:56:34.407 | INFO     | backend.main:shutdown_event:94 - Atajos de teclado deshabilitados
+2025-11-27 19:56:34.407 | INFO     | backend.main:shutdown_event:94 - Atajos de teclado deshabilitados
+2025-11-27 19:56:37.094 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 19:56:37.095 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 19:56:37.095 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 19:56:37.262 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 19:56:37.262 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 19:56:37.263 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 19:56:37.263 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 19:56:37.264 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 19:56:37.264 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 19:56:37.286 | INFO     | automation.hotkeys:start:46 - HotkeyManager iniciado con atajos globales
+2025-11-27 19:56:37.286 | INFO     | automation.hotkeys:start:46 - HotkeyManager iniciado con atajos globales
+2025-11-27 19:56:37.287 | INFO     | backend.main:startup_event:84 - ✨ Atajos de teclado habilitados:
+2025-11-27 19:56:37.287 | INFO     | backend.main:startup_event:84 - ✨ Atajos de teclado habilitados:
+2025-11-27 19:56:37.288 | INFO     | backend.main:startup_event:85 -    Ctrl+G        → Iniciar grabación
+2025-11-27 19:56:37.288 | INFO     | backend.main:startup_event:85 -    Ctrl+G        → Iniciar grabación
+2025-11-27 19:56:37.289 | INFO     | backend.main:startup_event:86 -    Ctrl+F        → Detener grabación
+2025-11-27 19:56:37.289 | INFO     | backend.main:startup_event:86 -    Ctrl+F        → Detener grabación
+2025-11-27 19:56:37.290 | INFO     | backend.main:startup_event:87 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-27 19:56:37.290 | INFO     | backend.main:startup_event:87 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-27 23:13:59.760 | INFO     | automation.recorder:start:38 - Grabación iniciada: ultima_grabacion
+2025-11-27 23:13:59.760 | INFO     | automation.recorder:start:38 - Grabación iniciada: ultima_grabacion
+2025-11-27 23:13:59.761 | INFO     | backend.main:_hotkey_start_recording:47 - 🎙️  Grabación iniciada con atajo: ultima_grabacion
+2025-11-27 23:13:59.761 | INFO     | backend.main:_hotkey_start_recording:47 - 🎙️  Grabación iniciada con atajo: ultima_grabacion
+2025-11-27 23:14:23.986 | INFO     | automation.recorder:stop:55 - Grabación detenida: ultima_grabacion
+2025-11-27 23:14:23.986 | INFO     | automation.recorder:stop:55 - Grabación detenida: ultima_grabacion
+2025-11-27 23:14:24.018 | INFO     | backend.main:_hotkey_stop_recording:58 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\ultima_grabacion.json
+2025-11-27 23:14:24.018 | INFO     | backend.main:_hotkey_stop_recording:58 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\ultima_grabacion.json
+2025-11-27 23:14:48.867 | INFO     | automation.hotkeys:stop:57 - HotkeyManager detenido
+2025-11-27 23:14:48.867 | INFO     | automation.hotkeys:stop:57 - HotkeyManager detenido
+2025-11-27 23:14:48.868 | INFO     | backend.main:shutdown_event:94 - Atajos de teclado deshabilitados
+2025-11-27 23:14:48.868 | INFO     | backend.main:shutdown_event:94 - Atajos de teclado deshabilitados
+2025-11-27 23:15:25.255 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 23:15:25.256 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 23:15:25.256 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 23:15:26.376 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 23:15:26.377 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 23:15:26.378 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 23:15:26.471 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 23:15:26.471 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 23:15:26.472 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 23:15:26.472 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 23:15:26.472 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 23:15:26.472 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 23:15:26.485 | INFO     | automation.hotkeys:start:46 - HotkeyManager iniciado con atajos globales
+2025-11-27 23:15:26.485 | INFO     | automation.hotkeys:start:46 - HotkeyManager iniciado con atajos globales
+2025-11-27 23:15:26.486 | INFO     | backend.main:startup_event:84 - ✨ Atajos de teclado habilitados:
+2025-11-27 23:15:26.486 | INFO     | backend.main:startup_event:84 - ✨ Atajos de teclado habilitados:
+2025-11-27 23:15:26.487 | INFO     | backend.main:startup_event:85 -    Ctrl+G        → Iniciar grabación
+2025-11-27 23:15:26.487 | INFO     | backend.main:startup_event:85 -    Ctrl+G        → Iniciar grabación
+2025-11-27 23:15:26.487 | INFO     | backend.main:startup_event:86 -    Ctrl+F        → Detener grabación
+2025-11-27 23:15:26.487 | INFO     | backend.main:startup_event:86 -    Ctrl+F        → Detener grabación
+2025-11-27 23:15:26.487 | INFO     | backend.main:startup_event:87 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-27 23:15:26.487 | INFO     | backend.main:startup_event:87 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-27 23:15:47.221 | INFO     | automation.recorder:start:38 - Grabación iniciada: ultima_grabacion
+2025-11-27 23:15:47.221 | INFO     | automation.recorder:start:38 - Grabación iniciada: ultima_grabacion
+2025-11-27 23:15:47.222 | INFO     | backend.main:_hotkey_start_recording:47 - 🎙️  Grabación iniciada con atajo: ultima_grabacion
+2025-11-27 23:15:47.222 | INFO     | backend.main:_hotkey_start_recording:47 - 🎙️  Grabación iniciada con atajo: ultima_grabacion
+2025-11-27 23:15:53.871 | INFO     | automation.recorder:stop:55 - Grabación detenida: ultima_grabacion
+2025-11-27 23:15:53.871 | INFO     | automation.recorder:stop:55 - Grabación detenida: ultima_grabacion
+2025-11-27 23:15:53.883 | INFO     | backend.main:_hotkey_stop_recording:58 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\ultima_grabacion.json
+2025-11-27 23:15:53.883 | INFO     | backend.main:_hotkey_stop_recording:58 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\ultima_grabacion.json
+2025-11-27 23:16:09.914 | INFO     | backend.main:run_batch:236 - Iteración 1 / 3 → NHC 111
+2025-11-27 23:16:09.914 | INFO     | backend.main:run_batch:236 - Iteración 1 / 3 → NHC 111
+2025-11-27 23:16:09.915 | INFO     | automation.player:play:47 - Ejecutando grabación 'test'
+2025-11-27 23:16:09.915 | INFO     | automation.player:play:47 - Ejecutando grabación 'test'
+2025-11-27 23:16:48.861 | INFO     | automation.player:stop:43 - Solicitud de detención de reproducción
+2025-11-27 23:16:48.861 | INFO     | automation.player:stop:43 - Solicitud de detención de reproducción
+2025-11-27 23:16:48.862 | INFO     | backend.main:_hotkey_stop_playback:68 - ⏹️  Reproducción detenida con atajo
+2025-11-27 23:16:48.862 | INFO     | backend.main:_hotkey_stop_playback:68 - ⏹️  Reproducción detenida con atajo
+2025-11-27 23:16:48.888 | WARNING  | automation.player:play:54 - Reproducción detenida por el usuario
+2025-11-27 23:16:48.888 | WARNING  | automation.player:play:54 - Reproducción detenida por el usuario
+2025-11-27 23:16:48.888 | WARNING  | backend.main:run_batch:234 - Reproducción detenida por el usuario en iteración 2
+2025-11-27 23:16:48.888 | WARNING  | backend.main:run_batch:234 - Reproducción detenida por el usuario en iteración 2
+2025-11-27 23:17:00.918 | INFO     | backend.main:run_batch:236 - Iteración 1 / 3 → NHC 111
+2025-11-27 23:17:00.918 | INFO     | backend.main:run_batch:236 - Iteración 1 / 3 → NHC 111
+2025-11-27 23:17:00.919 | INFO     | automation.player:play:47 - Ejecutando grabación 'ultima_grabacion'
+2025-11-27 23:17:00.919 | INFO     | automation.player:play:47 - Ejecutando grabación 'ultima_grabacion'
+2025-11-27 23:20:24.405 | INFO     | automation.hotkeys:stop:57 - HotkeyManager detenido
+2025-11-27 23:20:24.405 | INFO     | automation.hotkeys:stop:57 - HotkeyManager detenido
+2025-11-27 23:20:24.406 | INFO     | backend.main:shutdown_event:94 - Atajos de teclado deshabilitados
+2025-11-27 23:20:24.406 | INFO     | backend.main:shutdown_event:94 - Atajos de teclado deshabilitados
+2025-11-27 23:20:29.681 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 23:20:29.681 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-27 23:20:29.682 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 23:20:29.682 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 23:20:29.845 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 23:20:29.845 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-27 23:20:29.847 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-27 23:20:29.847 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-27 23:20:29.847 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 23:20:29.847 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-27 23:20:29.848 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 23:20:29.848 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-27 23:20:29.868 | INFO     | automation.hotkeys:start:47 - HotkeyManager iniciado con atajos globales
+2025-11-27 23:20:29.868 | INFO     | automation.hotkeys:start:47 - HotkeyManager iniciado con atajos globales
+2025-11-27 23:20:29.869 | INFO     | backend.main:startup_event:101 - ✨ Atajos de teclado habilitados:
+2025-11-27 23:20:29.869 | INFO     | backend.main:startup_event:101 - ✨ Atajos de teclado habilitados:
+2025-11-27 23:20:29.870 | INFO     | backend.main:startup_event:102 -    Ctrl+G        → Iniciar grabación
+2025-11-27 23:20:29.870 | INFO     | backend.main:startup_event:102 -    Ctrl+G        → Iniciar grabación
+2025-11-27 23:20:29.870 | INFO     | backend.main:startup_event:103 -    Ctrl+I        → Marcar posición del ratón (click)
+2025-11-27 23:20:29.870 | INFO     | backend.main:startup_event:103 -    Ctrl+I        → Marcar posición del ratón (click)
+2025-11-27 23:20:29.871 | INFO     | backend.main:startup_event:104 -    Ctrl+F        → Detener grabación
+2025-11-27 23:20:29.871 | INFO     | backend.main:startup_event:104 -    Ctrl+F        → Detener grabación
+2025-11-27 23:20:29.871 | INFO     | backend.main:startup_event:105 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-27 23:20:29.871 | INFO     | backend.main:startup_event:105 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-27 23:22:53.165 | INFO     | automation.hotkeys:stop:58 - HotkeyManager detenido
+2025-11-27 23:22:53.165 | INFO     | automation.hotkeys:stop:58 - HotkeyManager detenido
+2025-11-27 23:22:53.166 | INFO     | backend.main:shutdown_event:112 - Atajos de teclado deshabilitados
+2025-11-27 23:22:53.166 | INFO     | backend.main:shutdown_event:112 - Atajos de teclado deshabilitados
+2025-11-28 00:00:12.008 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 00:00:12.009 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-28 00:00:12.010 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 00:00:12.010 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 00:01:39.848 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 00:01:39.849 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-28 00:01:39.850 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 00:01:39.850 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:18:36.452 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:18:36.454 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-28 13:18:36.455 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:18:36.455 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:18:38.586 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:18:38.587 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-28 13:18:38.588 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:18:38.588 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:18:38.790 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:18:38.790 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:18:38.791 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-28 13:18:38.791 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-28 13:18:38.792 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:18:38.792 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:18:38.792 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:18:38.792 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:18:38.822 | INFO     | automation.hotkeys:start:47 - HotkeyManager iniciado con atajos globales
+2025-11-28 13:18:38.822 | INFO     | automation.hotkeys:start:47 - HotkeyManager iniciado con atajos globales
+2025-11-28 13:18:38.823 | INFO     | backend.main:startup_event:101 - ✨ Atajos de teclado habilitados:
+2025-11-28 13:18:38.823 | INFO     | backend.main:startup_event:101 - ✨ Atajos de teclado habilitados:
+2025-11-28 13:18:38.824 | INFO     | backend.main:startup_event:102 -    Ctrl+G        → Iniciar grabación
+2025-11-28 13:18:38.824 | INFO     | backend.main:startup_event:102 -    Ctrl+G        → Iniciar grabación
+2025-11-28 13:18:38.825 | INFO     | backend.main:startup_event:103 -    Ctrl+I        → Marcar posición del ratón (click)
+2025-11-28 13:18:38.825 | INFO     | backend.main:startup_event:103 -    Ctrl+I        → Marcar posición del ratón (click)
+2025-11-28 13:18:38.827 | INFO     | backend.main:startup_event:104 -    Ctrl+F        → Detener grabación
+2025-11-28 13:18:38.827 | INFO     | backend.main:startup_event:104 -    Ctrl+F        → Detener grabación
+2025-11-28 13:18:38.828 | INFO     | backend.main:startup_event:105 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-28 13:18:38.828 | INFO     | backend.main:startup_event:105 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-28 13:20:24.664 | INFO     | automation.recorder:start:41 - Grabación iniciada: ultima_grabacion (modo: marcar posiciones con Ctrl+I)
+2025-11-28 13:20:24.664 | INFO     | automation.recorder:start:41 - Grabación iniciada: ultima_grabacion (modo: marcar posiciones con Ctrl+I)
+2025-11-28 13:20:24.665 | INFO     | backend.main:_hotkey_start_recording:47 - 🎙️  Grabación iniciada con atajo: ultima_grabacion
+2025-11-28 13:20:24.665 | INFO     | backend.main:_hotkey_start_recording:47 - 🎙️  Grabación iniciada con atajo: ultima_grabacion
+2025-11-28 13:20:24.667 | INFO     | backend.main:_hotkey_start_recording:48 - 💡 Usa Ctrl+I para marcar posiciones del ratón
+2025-11-28 13:20:24.667 | INFO     | backend.main:_hotkey_start_recording:48 - 💡 Usa Ctrl+I para marcar posiciones del ratón
+2025-11-28 13:20:41.637 | INFO     | automation.recorder:stop:58 - Grabación detenida: ultima_grabacion
+2025-11-28 13:20:41.637 | INFO     | automation.recorder:stop:58 - Grabación detenida: ultima_grabacion
+2025-11-28 13:20:41.645 | INFO     | backend.main:_hotkey_stop_recording:74 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\ultima_grabacion.json
+2025-11-28 13:20:41.645 | INFO     | backend.main:_hotkey_stop_recording:74 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\ultima_grabacion.json
+2025-11-28 13:20:58.552 | INFO     | automation.recorder:start:41 - Grabación iniciada: test 28_11_2025 (modo: marcar posiciones con Ctrl+I)
+2025-11-28 13:20:58.552 | INFO     | automation.recorder:start:41 - Grabación iniciada: test 28_11_2025 (modo: marcar posiciones con Ctrl+I)
+2025-11-28 13:21:20.479 | INFO     | automation.recorder:stop:58 - Grabación detenida: test 28_11_2025
+2025-11-28 13:21:20.479 | INFO     | automation.recorder:stop:58 - Grabación detenida: test 28_11_2025
+2025-11-28 13:22:08.797 | INFO     | automation.hotkeys:stop:58 - HotkeyManager detenido
+2025-11-28 13:22:08.797 | INFO     | automation.hotkeys:stop:58 - HotkeyManager detenido
+2025-11-28 13:22:08.799 | INFO     | backend.main:shutdown_event:112 - Atajos de teclado deshabilitados
+2025-11-28 13:22:08.799 | INFO     | backend.main:shutdown_event:112 - Atajos de teclado deshabilitados
+2025-11-28 13:23:52.763 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:23:52.764 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-28 13:23:52.765 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:23:52.765 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:23:55.202 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:23:55.203 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-28 13:23:55.204 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:23:55.206 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:23:55.402 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:23:55.402 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:23:55.403 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-28 13:23:55.403 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_position
+2025-11-28 13:23:55.404 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:23:55.404 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:23:55.404 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:23:55.404 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:23:55.432 | INFO     | automation.hotkeys:start:47 - HotkeyManager iniciado con atajos globales
+2025-11-28 13:23:55.432 | INFO     | automation.hotkeys:start:47 - HotkeyManager iniciado con atajos globales
+2025-11-28 13:23:55.433 | INFO     | backend.main:startup_event:101 - ✨ Atajos de teclado habilitados:
+2025-11-28 13:23:55.433 | INFO     | backend.main:startup_event:101 - ✨ Atajos de teclado habilitados:
+2025-11-28 13:23:55.434 | INFO     | backend.main:startup_event:102 -    Ctrl+G        → Iniciar grabación
+2025-11-28 13:23:55.434 | INFO     | backend.main:startup_event:102 -    Ctrl+G        → Iniciar grabación
+2025-11-28 13:23:55.435 | INFO     | backend.main:startup_event:103 -    Ctrl+I        → Marcar posición del ratón (click)
+2025-11-28 13:23:55.435 | INFO     | backend.main:startup_event:103 -    Ctrl+I        → Marcar posición del ratón (click)
+2025-11-28 13:23:55.436 | INFO     | backend.main:startup_event:104 -    Ctrl+F        → Detener grabación
+2025-11-28 13:23:55.436 | INFO     | backend.main:startup_event:104 -    Ctrl+F        → Detener grabación
+2025-11-28 13:23:55.436 | INFO     | backend.main:startup_event:105 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-28 13:23:55.436 | INFO     | backend.main:startup_event:105 -    Ctrl+Shift+F  → Detener reproducción del bucle
+2025-11-28 13:25:53.192 | INFO     | backend.main:run_batch:254 - Iteración 1 / 3 → NHC 111
+2025-11-28 13:25:53.192 | INFO     | backend.main:run_batch:254 - Iteración 1 / 3 → NHC 111
+2025-11-28 13:25:53.193 | INFO     | automation.player:play:47 - Ejecutando grabación 'test 28_11_2025'
+2025-11-28 13:25:53.193 | INFO     | automation.player:play:47 - Ejecutando grabación 'test 28_11_2025'
+2025-11-28 13:26:18.571 | WARNING  | backend.main:run_batch:252 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 13:26:18.571 | WARNING  | backend.main:run_batch:252 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 13:29:18.650 | INFO     | automation.hotkeys:stop:58 - HotkeyManager detenido
+2025-11-28 13:29:18.650 | INFO     | automation.hotkeys:stop:58 - HotkeyManager detenido
+2025-11-28 13:29:18.651 | INFO     | backend.main:shutdown_event:112 - Atajos de teclado deshabilitados
+2025-11-28 13:29:18.651 | INFO     | backend.main:shutdown_event:112 - Atajos de teclado deshabilitados
+2025-11-28 13:47:28.022 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:47:28.023 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 13:47:28.024 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 13:47:28.024 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:47:28.025 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:47:30.310 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:47:30.311 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 13:47:30.312 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 13:47:30.312 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:47:30.312 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:47:30.482 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:47:30.482 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 13:47:30.483 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 13:47:30.483 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 13:47:30.484 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 13:47:30.484 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 13:47:30.488 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:47:30.488 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 13:47:30.488 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:47:30.488 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 13:47:30.515 | INFO     | automation.hotkeys:start:48 - HotkeyManager iniciado con atajos globales
+2025-11-28 13:47:30.515 | INFO     | automation.hotkeys:start:48 - HotkeyManager iniciado con atajos globales
+2025-11-28 13:47:30.516 | INFO     | backend.main:startup_event:122 - ✨ Atajos de teclado habilitados:
+2025-11-28 13:47:30.516 | INFO     | backend.main:startup_event:122 - ✨ Atajos de teclado habilitados:
+2025-11-28 13:47:30.517 | INFO     | backend.main:startup_event:123 -    Ctrl+G          → Iniciar grabación
+2025-11-28 13:47:30.517 | INFO     | backend.main:startup_event:123 -    Ctrl+G          → Iniciar grabación
+2025-11-28 13:47:30.518 | INFO     | backend.main:startup_event:124 -    Ctrl+Alt+I      → Grabar siguiente acción (click/tecla)
+2025-11-28 13:47:30.518 | INFO     | backend.main:startup_event:124 -    Ctrl+Alt+I      → Grabar siguiente acción (click/tecla)
+2025-11-28 13:47:30.519 | INFO     | backend.main:startup_event:125 -    Ctrl+Alt+M      → Grabar posición del ratón
+2025-11-28 13:47:30.519 | INFO     | backend.main:startup_event:125 -    Ctrl+Alt+M      → Grabar posición del ratón
+2025-11-28 13:47:30.519 | INFO     | backend.main:startup_event:126 -    Ctrl+F          → Detener grabación
+2025-11-28 13:47:30.519 | INFO     | backend.main:startup_event:126 -    Ctrl+F          → Detener grabación
+2025-11-28 13:47:30.520 | INFO     | backend.main:startup_event:127 -    Ctrl+Shift+F    → Detener reproducción del bucle
+2025-11-28 13:47:30.520 | INFO     | backend.main:startup_event:127 -    Ctrl+Shift+F    → Detener reproducción del bucle
+2025-11-28 13:47:56.904 | INFO     | automation.recorder:start:63 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 13:47:56.904 | INFO     | automation.recorder:start:63 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 13:47:56.905 | INFO     | automation.recorder:start:64 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 13:47:56.905 | INFO     | automation.recorder:start:64 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 13:47:56.906 | INFO     | automation.recorder:start:65 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 13:47:56.906 | INFO     | automation.recorder:start:65 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 13:48:29.790 | INFO     | automation.recorder:capture_mouse_position:102 - 📍 Posición del ratón guardada: (110, 309)
+2025-11-28 13:48:29.790 | INFO     | automation.recorder:capture_mouse_position:102 - 📍 Posición del ratón guardada: (110, 309)
+2025-11-28 13:48:29.792 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 13:48:29.792 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 13:48:33.564 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:48:33.564 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:48:33.565 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:48:33.565 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:48:34.506 | DEBUG    | automation.recorder:_handle_captured_action:228 - Acción guardada: ActionType.MOUSE_CLICK - {'x': 109, 'y': 311, 'button': 'Button.left'}
+2025-11-28 13:48:34.506 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.MOUSE_CLICK
+y': 311, 'button': 'Button.left'}
+2025-11-28 13:48:34.506 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.MOUSE_CLICK
+2025-11-28 13:48:43.965 | INFO     | automation.recorder:capture_mouse_position:102 - 📍 Posición del ratón guardada: (1009, 702)
+2025-11-28 13:48:43.965 | INFO     | automation.recorder:capture_mouse_position:102 - 📍 Posición del ratón guardada: (1009, 702)
+2025-11-28 13:48:43.966 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 13:48:43.966 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 13:48:51.084 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:48:51.084 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:48:51.086 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:48:51.086 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:48:52.822 | DEBUG    | automation.recorder:_handle_captured_action:228 - Acción guardada: ActionType.KEYBOARD - {'key': '\x16'}
+2025-11-28 13:48:52.822 | DEBUG    | automation.recorder:_handle_captured_action:228 - Acción guardada: ActionType.KEYBOARD - {'key': '\x16'}
+2025-11-28 13:48:52.822 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.KEYBOARD
+2025-11-28 13:48:52.822 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.KEYBOARD
+2025-11-28 13:49:06.045 | INFO     | automation.recorder:stop:83 - Grabación detenida: test2
+2025-11-28 13:49:06.045 | INFO     | automation.recorder:stop:83 - Grabación detenida: test2
+2025-11-28 13:49:06.085 | INFO     | backend.main:_hotkey_stop_recording:94 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\test2.json
+2025-11-28 13:49:06.085 | INFO     | backend.main:_hotkey_stop_recording:94 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\test2.json
+2025-11-28 13:49:13.629 | INFO     | automation.recorder:start:63 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 13:49:13.629 | INFO     | automation.recorder:start:63 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 13:49:13.630 | INFO     | automation.recorder:start:64 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 13:49:13.630 | INFO     | automation.recorder:start:64 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 13:49:13.631 | INFO     | automation.recorder:start:65 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 13:49:13.631 | INFO     | automation.recorder:start:65 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 13:49:19.590 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:49:19.590 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:49:19.591 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:49:19.591 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:49:21.051 | DEBUG    | automation.recorder:_handle_captured_action:228 - Acción guardada: ActionType.KEYBOARD - {'key': '<77>'}
+2025-11-28 13:49:21.051 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.KEYBOARD
+>'}
+2025-11-28 13:49:21.051 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.KEYBOARD
+2025-11-28 13:49:21.052 | INFO     | automation.recorder:capture_mouse_position:102 - 📍 Posición del ratón guardada: (112, 312)
+2025-11-28 13:49:21.052 | INFO     | automation.recorder:capture_mouse_position:102 - 📍 Posición del ratón guardada: (112, 312)
+2025-11-28 13:49:21.053 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 13:49:21.053 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 13:49:27.458 | INFO     | automation.recorder:stop:83 - Grabación detenida: test2
+2025-11-28 13:49:27.458 | INFO     | automation.recorder:stop:83 - Grabación detenida: test2
+2025-11-28 13:49:31.961 | INFO     | automation.recorder:start:63 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 13:49:31.961 | INFO     | automation.recorder:start:63 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 13:49:31.962 | INFO     | automation.recorder:start:64 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 13:49:31.962 | INFO     | automation.recorder:start:64 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 13:49:31.963 | INFO     | automation.recorder:start:65 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 13:49:31.963 | INFO     | automation.recorder:start:65 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 13:49:36.624 | INFO     | automation.recorder:capture_mouse_position:102 - 📍 Posición del ratón guardada: (123, 321)
+2025-11-28 13:49:36.624 | INFO     | automation.recorder:capture_mouse_position:102 - 📍 Posición del ratón guardada: (123, 321)
+2025-11-28 13:49:36.624 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 13:49:36.624 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 13:49:38.579 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:49:38.579 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:49:38.580 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:49:38.580 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:49:39.513 | DEBUG    | automation.recorder:_handle_captured_action:228 - Acción guardada: ActionType.MOUSE_CLICK - {'x': 123, 'y': 321, 'button': 'Button.left'}
+2025-11-28 13:49:39.514 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.MOUSE_CLICK
+y': 321, 'button': 'Button.left'}
+2025-11-28 13:49:39.514 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.MOUSE_CLICK
+2025-11-28 13:49:47.414 | INFO     | automation.recorder:capture_mouse_position:102 - 📍 Posición del ratón guardada: (1118, 709)
+2025-11-28 13:49:47.414 | INFO     | automation.recorder:capture_mouse_position:102 - 📍 Posición del ratón guardada: (1118, 709)
+2025-11-28 13:49:47.415 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 13:49:47.415 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 13:49:49.966 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:49:49.966 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:49:49.968 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:49:49.968 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:49:50.843 | DEBUG    | automation.recorder:_handle_captured_action:228 - Acción guardada: ActionType.MOUSE_CLICK - {'x': 1040, 'y': 697, 'button': 'Button.left'}
+2025-11-28 13:49:50.843 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.MOUSE_CLICK
+'y': 697, 'button': 'Button.left'}
+2025-11-28 13:49:50.843 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.MOUSE_CLICK
+2025-11-28 13:49:53.318 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:49:53.318 | INFO     | automation.recorder:wait_for_next_action:129 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 13:49:53.319 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:49:53.319 | INFO     | automation.recorder:wait_for_next_action:130 - 💡 Presiona una tecla o haz un click ahora
+2025-11-28 13:49:54.152 | DEBUG    | automation.recorder:_handle_captured_action:228 - Acción guardada: ActionType.KEYBOARD - {'key': '\x16'}
+2025-11-28 13:49:54.152 | DEBUG    | automation.recorder:_handle_captured_action:228 - Acción guardada: ActionType.KEYBOARD - {'key': '\x16'}
+2025-11-28 13:49:54.153 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.KEYBOARD
+2025-11-28 13:49:54.153 | INFO     | automation.recorder:wait_for_next_action:141 - ✅ Acción capturada y guardada: ActionType.KEYBOARD
+2025-11-28 13:49:55.953 | INFO     | automation.recorder:stop:83 - Grabación detenida: test2
+2025-11-28 13:49:55.953 | INFO     | automation.recorder:stop:83 - Grabación detenida: test2
+2025-11-28 13:49:55.960 | INFO     | backend.main:_hotkey_stop_recording:94 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\test2.json
+2025-11-28 13:49:55.960 | INFO     | backend.main:_hotkey_stop_recording:94 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\test2.json
+2025-11-28 14:00:06.434 | INFO     | automation.hotkeys:stop:59 - HotkeyManager detenido
+2025-11-28 14:00:06.434 | INFO     | automation.hotkeys:stop:59 - HotkeyManager detenido
+2025-11-28 14:00:06.448 | INFO     | backend.main:shutdown_event:134 - Atajos de teclado deshabilitados
+2025-11-28 14:00:06.448 | INFO     | backend.main:shutdown_event:134 - Atajos de teclado deshabilitados
+2025-11-28 14:03:57.997 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 14:03:57.999 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 14:03:58.000 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 14:03:58.001 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 14:03:58.002 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 14:03:58.238 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 14:03:58.238 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 14:03:58.240 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 14:03:58.240 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 14:03:58.240 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 14:03:58.240 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 14:03:58.241 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 14:03:58.241 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 14:03:58.242 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 14:03:58.242 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 14:03:58.289 | INFO     | automation.hotkeys:start:48 - HotkeyManager iniciado con atajos globales
+2025-11-28 14:03:58.289 | INFO     | automation.hotkeys:start:48 - HotkeyManager iniciado con atajos globales
+2025-11-28 14:03:58.291 | INFO     | backend.main:startup_event:122 - ✨ Atajos de teclado habilitados:
+2025-11-28 14:03:58.291 | INFO     | backend.main:startup_event:122 - ✨ Atajos de teclado habilitados:
+2025-11-28 14:03:58.292 | INFO     | backend.main:startup_event:123 -    Ctrl+G          → Iniciar grabación
+2025-11-28 14:03:58.292 | INFO     | backend.main:startup_event:123 -    Ctrl+G          → Iniciar grabación
+2025-11-28 14:03:58.292 | INFO     | backend.main:startup_event:124 -    Ctrl+Alt+I      → Grabar siguiente acción (click/tecla)
+2025-11-28 14:03:58.292 | INFO     | backend.main:startup_event:124 -    Ctrl+Alt+I      → Grabar siguiente acción (click/tecla)
+2025-11-28 14:03:58.293 | INFO     | backend.main:startup_event:125 -    Ctrl+Alt+M      → Grabar posición del ratón
+2025-11-28 14:03:58.293 | INFO     | backend.main:startup_event:125 -    Ctrl+Alt+M      → Grabar posición del ratón
+2025-11-28 14:03:58.294 | INFO     | backend.main:startup_event:126 -    Ctrl+F          → Detener grabación
+2025-11-28 14:03:58.294 | INFO     | backend.main:startup_event:126 -    Ctrl+F          → Detener grabación
+2025-11-28 14:03:58.295 | INFO     | backend.main:startup_event:127 -    Ctrl+Shift+F    → Detener reproducción del bucle
+2025-11-28 14:03:58.295 | INFO     | backend.main:startup_event:127 -    Ctrl+Shift+F    → Detener reproducción del bucle
+2025-11-28 15:23:08.084 | INFO     | automation.hotkeys:stop:59 - HotkeyManager detenido
+2025-11-28 15:23:08.084 | INFO     | automation.hotkeys:stop:59 - HotkeyManager detenido
+2025-11-28 15:23:08.085 | INFO     | backend.main:shutdown_event:134 - Atajos de teclado deshabilitados
+2025-11-28 15:23:08.085 | INFO     | backend.main:shutdown_event:134 - Atajos de teclado deshabilitados
+2025-11-28 15:23:09.969 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:23:09.969 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:23:09.970 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:23:09.970 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:23:09.970 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:23:10.106 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:23:10.106 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:23:10.107 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:23:10.107 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:23:10.108 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:23:10.108 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:23:10.108 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:23:10.108 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:23:10.108 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:23:10.108 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:23:10.124 | INFO     | automation.hotkeys:start:48 - HotkeyManager iniciado con atajos globales
+2025-11-28 15:23:10.124 | INFO     | automation.hotkeys:start:48 - HotkeyManager iniciado con atajos globales
+2025-11-28 15:23:10.124 | INFO     | backend.main:startup_event:122 - ✨ Atajos de teclado habilitados:
+2025-11-28 15:23:10.124 | INFO     | backend.main:startup_event:122 - ✨ Atajos de teclado habilitados:
+2025-11-28 15:23:10.125 | INFO     | backend.main:startup_event:123 -    Ctrl+G          → Iniciar grabación
+2025-11-28 15:23:10.125 | INFO     | backend.main:startup_event:123 -    Ctrl+G          → Iniciar grabación
+2025-11-28 15:23:10.125 | INFO     | backend.main:startup_event:124 -    Ctrl+Alt+I      → Grabar siguiente acción (click/tecla)
+2025-11-28 15:23:10.125 | INFO     | backend.main:startup_event:124 -    Ctrl+Alt+I      → Grabar siguiente acción (click/tecla)
+2025-11-28 15:23:10.125 | INFO     | backend.main:startup_event:125 -    Ctrl+Alt+M      → Grabar posición del ratón
+2025-11-28 15:23:10.125 | INFO     | backend.main:startup_event:125 -    Ctrl+Alt+M      → Grabar posición del ratón
+2025-11-28 15:23:10.126 | INFO     | backend.main:startup_event:126 -    Ctrl+F          → Detener grabación
+2025-11-28 15:23:10.126 | INFO     | backend.main:startup_event:126 -    Ctrl+F          → Detener grabación
+2025-11-28 15:23:10.126 | INFO     | backend.main:startup_event:127 -    Ctrl+Shift+F    → Detener reproducción del bucle
+2025-11-28 15:23:10.126 | INFO     | backend.main:startup_event:127 -    Ctrl+Shift+F    → Detener reproducción del bucle
+2025-11-28 15:23:13.267 | INFO     | automation.hotkeys:stop:59 - HotkeyManager detenido
+2025-11-28 15:23:13.267 | INFO     | automation.hotkeys:stop:59 - HotkeyManager detenido
+2025-11-28 15:23:13.268 | INFO     | backend.main:shutdown_event:134 - Atajos de teclado deshabilitados
+2025-11-28 15:23:13.268 | INFO     | backend.main:shutdown_event:134 - Atajos de teclado deshabilitados
+2025-11-28 15:25:13.435 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:25:13.435 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:25:13.436 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:25:13.436 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:25:13.437 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:25:14.680 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:25:14.681 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:25:14.682 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:25:14.682 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:25:14.683 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:25:14.813 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:25:14.813 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:25:14.813 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:25:14.813 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:25:14.814 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:25:14.814 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:25:14.814 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:25:14.814 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:25:14.815 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:25:14.815 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:25:14.829 | INFO     | automation.hotkeys:start:48 - HotkeyManager iniciado con atajos globales
+2025-11-28 15:25:14.829 | INFO     | automation.hotkeys:start:48 - HotkeyManager iniciado con atajos globales
+2025-11-28 15:25:14.830 | INFO     | backend.main:startup_event:122 - ✨ Atajos de teclado habilitados:
+2025-11-28 15:25:14.830 | INFO     | backend.main:startup_event:122 - ✨ Atajos de teclado habilitados:
+2025-11-28 15:25:14.830 | INFO     | backend.main:startup_event:123 -    Ctrl+G          → Iniciar grabación
+2025-11-28 15:25:14.830 | INFO     | backend.main:startup_event:123 -    Ctrl+G          → Iniciar grabación
+2025-11-28 15:25:14.830 | INFO     | backend.main:startup_event:124 -    Ctrl+Alt+I      → Grabar siguiente acción (click/tecla)
+2025-11-28 15:25:14.830 | INFO     | backend.main:startup_event:124 -    Ctrl+Alt+I      → Grabar siguiente acción (click/tecla)
+2025-11-28 15:25:14.832 | INFO     | backend.main:startup_event:125 -    Ctrl+Alt+M      → Grabar posición del ratón
+2025-11-28 15:25:14.832 | INFO     | backend.main:startup_event:125 -    Ctrl+Alt+M      → Grabar posición del ratón
+2025-11-28 15:25:14.832 | INFO     | backend.main:startup_event:126 -    Ctrl+F          → Detener grabación
+2025-11-28 15:25:14.832 | INFO     | backend.main:startup_event:126 -    Ctrl+F          → Detener grabación
+2025-11-28 15:25:14.832 | INFO     | backend.main:startup_event:127 -    Ctrl+Shift+F    → Detener reproducción del bucle
+2025-11-28 15:25:14.832 | INFO     | backend.main:startup_event:127 -    Ctrl+Shift+F    → Detener reproducción del bucle
+2025-11-28 15:25:36.309 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 15:25:36.309 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 15:25:36.310 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:25:36.310 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:25:36.311 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:25:36.311 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:25:48.236 | INFO     | automation.recorder:wait_for_next_action:134 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 15:25:48.236 | INFO     | automation.recorder:wait_for_next_action:134 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 15:25:48.237 | INFO     | automation.recorder:wait_for_next_action:135 - 💡 Presiona una tecla, combinación de teclas o haz un click ahora
+2025-11-28 15:25:48.237 | INFO     | automation.recorder:wait_for_next_action:135 - 💡 Presiona una tecla, combinación de teclas o haz un click ahora
+2025-11-28 15:25:49.569 | DEBUG    | automation.recorder:_handle_captured_action:291 - Acción guardada: ActionType.KEYBOARD - {'key': '\x03', 'modifiers': ['ctrl'], 'combination': 'ctrl+\x03'}
+2025-11-28 15:25:49.570 | INFO     | automation.recorder:wait_for_next_action:145 - ✅ Acción capturada y guardada
+YBOARD - {'key': '\x03', 'modifiers': ['ctrl'], 'combination': 'ctrl+\x03'}
+2025-11-28 15:25:49.570 | INFO     | automation.recorder:wait_for_next_action:145 - ✅ Acción capturada y guardada
+2025-11-28 15:25:50.597 | INFO     | automation.recorder:wait_for_next_action:134 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 15:25:50.597 | INFO     | automation.recorder:wait_for_next_action:134 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 15:25:50.597 | INFO     | automation.recorder:wait_for_next_action:135 - 💡 Presiona una tecla, combinación de teclas o haz un click ahora
+2025-11-28 15:25:50.597 | INFO     | automation.recorder:wait_for_next_action:135 - 💡 Presiona una tecla, combinación de teclas o haz un click ahora
+2025-11-28 15:25:52.093 | DEBUG    | automation.recorder:_handle_captured_action:291 - Acción guardada: ActionType.KEYBOARD - {'key': '\x16', 'modifiers': ['ctrl'], 'combination': 'ctrl+\x16'}
+2025-11-28 15:25:52.093 | DEBUG    | automation.recorder:_handle_captured_action:291 - Acción guardada: ActionType.KEYBOARD - {'key': '\x16', 'modifiers': ['ctrl'], 'combination': 'ctrl+\x16'}
+2025-11-28 15:25:52.093 | INFO     | automation.recorder:wait_for_next_action:145 - ✅ Acción capturada y guardada
+2025-11-28 15:25:52.093 | INFO     | automation.recorder:wait_for_next_action:145 - ✅ Acción capturada y guardada
+2025-11-28 15:25:57.581 | INFO     | automation.recorder:stop:88 - Grabación detenida: test2
+2025-11-28 15:25:57.581 | INFO     | automation.recorder:stop:88 - Grabación detenida: test2
+2025-11-28 15:26:19.006 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 15:26:19.006 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 15:26:19.007 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:26:19.007 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:26:19.007 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:26:19.007 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:26:29.570 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (49, 290)
+2025-11-28 15:26:29.570 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (49, 290)
+2025-11-28 15:26:29.571 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:26:29.571 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:26:36.356 | INFO     | automation.recorder:stop:88 - Grabación detenida: test2
+2025-11-28 15:26:36.356 | INFO     | automation.recorder:stop:88 - Grabación detenida: test2
+2025-11-28 15:26:38.359 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 15:26:38.359 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 15:26:38.359 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:26:38.359 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:26:38.360 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:26:38.360 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:26:41.334 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (40, 288)
+2025-11-28 15:26:41.334 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (40, 288)
+2025-11-28 15:26:41.335 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:26:41.335 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:26:47.068 | INFO     | automation.recorder:wait_for_next_action:134 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 15:26:47.068 | INFO     | automation.recorder:wait_for_next_action:134 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 15:26:47.069 | INFO     | automation.recorder:wait_for_next_action:135 - 💡 Presiona una tecla, combinación de teclas o haz un click ahora
+2025-11-28 15:26:47.069 | INFO     | automation.recorder:wait_for_next_action:135 - 💡 Presiona una tecla, combinación de teclas o haz un click ahora
+2025-11-28 15:26:47.705 | DEBUG    | automation.recorder:_handle_captured_action:291 - Acción guardada: ActionType.KEYBOARD - {'key': '\x03'}
+2025-11-28 15:26:47.705 | INFO     | automation.recorder:wait_for_next_action:145 - ✅ Acción capturada y guardada
+YBOARD - {'key': '\x03'}
+2025-11-28 15:26:47.705 | INFO     | automation.recorder:wait_for_next_action:145 - ✅ Acción capturada y guardada
+2025-11-28 15:26:53.622 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (453, 610)
+2025-11-28 15:26:53.622 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (453, 610)
+2025-11-28 15:26:53.623 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:26:53.623 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:26:56.085 | INFO     | automation.recorder:wait_for_next_action:134 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 15:26:56.085 | INFO     | automation.recorder:wait_for_next_action:134 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 15:26:56.086 | INFO     | automation.recorder:wait_for_next_action:135 - 💡 Presiona una tecla, combinación de teclas o haz un click ahora
+2025-11-28 15:26:56.086 | INFO     | automation.recorder:wait_for_next_action:135 - 💡 Presiona una tecla, combinación de teclas o haz un click ahora
+2025-11-28 15:26:56.937 | DEBUG    | automation.recorder:_handle_captured_action:291 - Acción guardada: ActionType.MOUSE_CLICK - {'x': 451, 'y': 609, 'button': 'Button.left'}
+2025-11-28 15:26:56.937 | INFO     | automation.recorder:wait_for_next_action:145 - ✅ Acción capturada y guardada
+USE_CLICK - {'x': 451, 'y': 609, 'button': 'Button.left'}
+2025-11-28 15:26:56.937 | INFO     | automation.recorder:wait_for_next_action:145 - ✅ Acción capturada y guardada
+2025-11-28 15:27:01.512 | INFO     | automation.recorder:wait_for_next_action:134 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 15:27:01.512 | INFO     | automation.recorder:wait_for_next_action:134 - ⏳ Esperando acción del usuario... (timeout: 10.0s)
+2025-11-28 15:27:01.512 | INFO     | automation.recorder:wait_for_next_action:135 - 💡 Presiona una tecla, combinación de teclas o haz un click ahora
+2025-11-28 15:27:01.512 | INFO     | automation.recorder:wait_for_next_action:135 - 💡 Presiona una tecla, combinación de teclas o haz un click ahora
+2025-11-28 15:27:02.397 | DEBUG    | automation.recorder:_handle_captured_action:291 - Acción guardada: ActionType.KEYBOARD - {'key': '\x16', 'modifiers': ['ctrl'], 'combination': 'ctrl+\x16'}
+2025-11-28 15:27:02.398 | INFO     | automation.recorder:wait_for_next_action:145 - ✅ Acción capturada y guardada
+YBOARD - {'key': '\x16', 'modifiers': ['ctrl'], 'combination': 'ctrl+\x16'}
+2025-11-28 15:27:02.398 | INFO     | automation.recorder:wait_for_next_action:145 - ✅ Acción capturada y guardada
+2025-11-28 15:27:04.756 | INFO     | automation.recorder:stop:88 - Grabación detenida: test2
+2025-11-28 15:27:04.756 | INFO     | automation.recorder:stop:88 - Grabación detenida: test2
+2025-11-28 15:27:26.702 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:27:26.702 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:27:26.702 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:27:26.702 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:27:27.549 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:27:27.549 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:27:40.545 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:27:40.545 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:27:40.545 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:27:40.545 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:27:41.379 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:27:41.379 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:27:42.948 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:27:42.948 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:27:42.948 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:27:42.948 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:27:43.782 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:27:43.782 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:28:33.353 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:28:33.353 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:28:33.354 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:28:33.354 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:28:37.204 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:28:37.204 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:28:55.748 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 15:28:55.748 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 15:28:55.749 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:28:55.749 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:28:55.750 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:28:55.750 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:29:00.117 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (49, 275)
+2025-11-28 15:29:00.117 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (49, 275)
+2025-11-28 15:29:00.117 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:29:00.117 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:29:02.537 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (1854, 277)
+2025-11-28 15:29:02.537 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (1854, 277)
+2025-11-28 15:29:02.538 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:29:02.538 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:29:05.616 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (35, 1108)
+2025-11-28 15:29:05.616 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (35, 1108)
+2025-11-28 15:29:05.617 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:29:05.617 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:29:08.785 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (1868, 1122)
+2025-11-28 15:29:08.785 | INFO     | automation.recorder:capture_mouse_position:106 - 📍 Posición del ratón guardada: (1868, 1122)
+2025-11-28 15:29:08.786 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:29:08.786 | INFO     | backend.main:_hotkey_capture_mouse_position:79 - 📍 Posición del ratón guardada
+2025-11-28 15:29:10.434 | INFO     | automation.recorder:stop:88 - Grabación detenida: test2
+2025-11-28 15:29:10.434 | INFO     | automation.recorder:stop:88 - Grabación detenida: test2
+2025-11-28 15:29:31.748 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:29:31.748 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:29:31.749 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:29:31.749 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:29:36.155 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:29:36.155 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:29:45.227 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 15:29:45.227 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: test2 (modo manual)
+2025-11-28 15:29:45.228 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:29:45.228 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:29:45.229 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:29:45.229 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:31:10.726 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:31:10.726 | INFO     | backend.main:run_batch:325 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:31:10.727 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:31:10.727 | INFO     | automation.player:play:47 - Ejecutando grabación 'test2'
+2025-11-28 15:31:15.134 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:31:15.134 | WARNING  | backend.main:run_batch:323 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:31:15.249 | INFO     | automation.hotkeys:stop:59 - HotkeyManager detenido
+2025-11-28 15:31:15.249 | INFO     | automation.hotkeys:stop:59 - HotkeyManager detenido
+2025-11-28 15:31:15.251 | INFO     | backend.main:shutdown_event:134 - Atajos de teclado deshabilitados
+2025-11-28 15:31:15.251 | INFO     | backend.main:shutdown_event:134 - Atajos de teclado deshabilitados
+2025-11-28 15:31:18.527 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:31:18.528 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:31:18.529 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:31:18.530 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:31:18.530 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:31:18.714 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:31:18.714 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:31:18.716 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:31:18.716 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:31:18.716 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:31:18.716 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:31:18.717 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:31:18.717 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:31:18.718 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:31:18.718 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:31:18.746 | INFO     | automation.hotkeys:start:48 - HotkeyManager iniciado con atajos globales
+2025-11-28 15:31:18.746 | INFO     | automation.hotkeys:start:48 - HotkeyManager iniciado con atajos globales
+2025-11-28 15:31:18.748 | INFO     | backend.main:startup_event:122 - ✨ Atajos de teclado habilitados:
+2025-11-28 15:31:18.748 | INFO     | backend.main:startup_event:122 - ✨ Atajos de teclado habilitados:
+2025-11-28 15:31:18.749 | INFO     | backend.main:startup_event:123 -    Ctrl+G          → Iniciar grabación
+2025-11-28 15:31:18.749 | INFO     | backend.main:startup_event:123 -    Ctrl+G          → Iniciar grabación
+2025-11-28 15:31:18.750 | INFO     | backend.main:startup_event:124 -    Ctrl+Alt+I      → Grabar siguiente acción (click/tecla)
+2025-11-28 15:31:18.750 | INFO     | backend.main:startup_event:124 -    Ctrl+Alt+I      → Grabar siguiente acción (click/tecla)
+2025-11-28 15:31:18.751 | INFO     | backend.main:startup_event:125 -    Ctrl+Alt+M      → Grabar posición del ratón
+2025-11-28 15:31:18.751 | INFO     | backend.main:startup_event:125 -    Ctrl+Alt+M      → Grabar posición del ratón
+2025-11-28 15:31:18.751 | INFO     | backend.main:startup_event:126 -    Ctrl+F          → Detener grabación
+2025-11-28 15:31:18.751 | INFO     | backend.main:startup_event:126 -    Ctrl+F          → Detener grabación
+2025-11-28 15:31:18.753 | INFO     | backend.main:startup_event:127 -    Ctrl+Shift+F    → Detener reproducción del bucle
+2025-11-28 15:31:18.753 | INFO     | backend.main:startup_event:127 -    Ctrl+Shift+F    → Detener reproducción del bucle
+2025-11-28 15:34:56.486 | INFO     | automation.hotkeys:stop:59 - HotkeyManager detenido
+2025-11-28 15:34:56.486 | INFO     | automation.hotkeys:stop:59 - HotkeyManager detenido
+2025-11-28 15:34:56.487 | INFO     | backend.main:shutdown_event:134 - Atajos de teclado deshabilitados
+2025-11-28 15:34:56.487 | INFO     | backend.main:shutdown_event:134 - Atajos de teclado deshabilitados
+2025-11-28 15:35:03.470 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:35:03.471 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:35:03.472 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:35:03.472 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:35:03.472 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:35:03.473 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_automation
+2025-11-28 15:35:05.797 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:35:05.797 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:35:05.799 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:35:05.800 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:35:05.800 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:35:05.801 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_automation
+2025-11-28 15:35:05.972 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:35:05.972 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:35:05.974 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:35:05.974 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:35:05.974 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:35:05.974 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:35:05.975 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:35:05.975 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:35:05.976 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:35:05.976 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:35:05.977 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_automation
+2025-11-28 15:35:05.977 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_automation
+2025-11-28 15:35:06.005 | INFO     | automation.hotkeys:start:50 - HotkeyManager iniciado con atajos globales
+2025-11-28 15:35:06.005 | INFO     | automation.hotkeys:start:50 - HotkeyManager iniciado con atajos globales
+2025-11-28 15:35:06.006 | INFO     | backend.main:startup_event:189 - ✨ Atajos de teclado habilitados:
+2025-11-28 15:35:06.006 | INFO     | backend.main:startup_event:189 - ✨ Atajos de teclado habilitados:
+2025-11-28 15:35:06.006 | INFO     | backend.main:startup_event:190 -    Ctrl+G / Ctrl+R     → Iniciar grabación
+2025-11-28 15:35:06.006 | INFO     | backend.main:startup_event:190 -    Ctrl+G / Ctrl+R     → Iniciar grabación
+2025-11-28 15:35:06.006 | INFO     | backend.main:startup_event:191 -    Ctrl+Alt+I          → Grabar siguiente acción (click/tecla)
+2025-11-28 15:35:06.006 | INFO     | backend.main:startup_event:191 -    Ctrl+Alt+I          → Grabar siguiente acción (click/tecla)
+2025-11-28 15:35:06.010 | INFO     | backend.main:startup_event:192 -    Ctrl+Alt+M          → Grabar posición del ratón
+2025-11-28 15:35:06.010 | INFO     | backend.main:startup_event:192 -    Ctrl+Alt+M          → Grabar posición del ratón
+2025-11-28 15:35:06.010 | INFO     | backend.main:startup_event:193 -    Ctrl+F              → Detener grabación
+2025-11-28 15:35:06.010 | INFO     | backend.main:startup_event:193 -    Ctrl+F              → Detener grabación
+2025-11-28 15:35:06.012 | INFO     | backend.main:startup_event:194 -    Ctrl+Shift+I        → Iniciar bucle automático
+2025-11-28 15:35:06.012 | INFO     | backend.main:startup_event:194 -    Ctrl+Shift+I        → Iniciar bucle automático
+2025-11-28 15:35:06.012 | INFO     | backend.main:startup_event:195 -    Ctrl+Shift+F        → Detener reproducción del bucle
+2025-11-28 15:35:06.012 | INFO     | backend.main:startup_event:195 -    Ctrl+Shift+F        → Detener reproducción del bucle
+2025-11-28 15:35:17.842 | INFO     | backend.main:start_in_thread:160 - 🚀 Iniciando bucle automático con hotkey:
+2025-11-28 15:35:17.842 | INFO     | backend.main:start_in_thread:160 - 🚀 Iniciando bucle automático con hotkey:
+2025-11-28 15:35:17.843 | INFO     | backend.main:start_in_thread:161 -    - Grabación: ultima_grabacion
+2025-11-28 15:35:17.843 | INFO     | backend.main:start_in_thread:161 -    - Grabación: ultima_grabacion
+2025-11-28 15:35:17.844 | INFO     | backend.main:start_in_thread:162 -    - Total NHC: 3
+2025-11-28 15:35:17.844 | INFO     | backend.main:start_in_thread:162 -    - Total NHC: 3
+2025-11-28 15:35:17.846 | INFO     | backend.main:run_batch:395 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:35:17.846 | INFO     | backend.main:run_batch:395 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:35:17.965 | DEBUG    | backend.main:run_batch:399 - NHC '111' copiado al portapapeles
+2025-11-28 15:35:17.965 | DEBUG    | backend.main:run_batch:399 - NHC '111' copiado al portapapeles
+2025-11-28 15:35:17.966 | INFO     | automation.player:play:47 - Ejecutando grabación 'ultima_grabacion'
+2025-11-28 15:35:17.966 | INFO     | automation.player:play:47 - Ejecutando grabación 'ultima_grabacion'
+2025-11-28 15:35:36.452 | WARNING  | backend.main:run_batch:393 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:35:36.452 | WARNING  | backend.main:run_batch:393 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:37:10.534 | INFO     | automation.hotkeys:stop:61 - HotkeyManager detenido
+2025-11-28 15:37:10.534 | INFO     | automation.hotkeys:stop:61 - HotkeyManager detenido
+2025-11-28 15:37:10.535 | INFO     | backend.main:shutdown_event:202 - Atajos de teclado deshabilitados
+2025-11-28 15:37:10.535 | INFO     | backend.main:shutdown_event:202 - Atajos de teclado deshabilitados
+2025-11-28 15:37:14.583 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:37:14.585 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:37:14.587 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:37:14.590 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:37:14.591 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:37:14.593 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_automation
+2025-11-28 15:37:14.796 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:37:14.796 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_recording
+2025-11-28 15:37:14.797 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:37:14.797 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: wait_next_action
+2025-11-28 15:37:14.798 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:37:14.798 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: capture_mouse_position
+2025-11-28 15:37:14.799 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:37:14.799 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_recording
+2025-11-28 15:37:14.800 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:37:14.800 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: stop_playback
+2025-11-28 15:37:14.800 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_automation
+2025-11-28 15:37:14.800 | DEBUG    | automation.hotkeys:register_callback:26 - Callback registrado: start_automation
+2025-11-28 15:37:14.838 | INFO     | automation.hotkeys:start:50 - HotkeyManager iniciado con atajos globales
+2025-11-28 15:37:14.838 | INFO     | automation.hotkeys:start:50 - HotkeyManager iniciado con atajos globales
+2025-11-28 15:37:14.840 | INFO     | backend.main:startup_event:189 - ✨ Atajos de teclado habilitados:
+2025-11-28 15:37:14.840 | INFO     | backend.main:startup_event:189 - ✨ Atajos de teclado habilitados:
+2025-11-28 15:37:14.841 | INFO     | backend.main:startup_event:190 -    Ctrl+G / Ctrl+R     → Iniciar grabación
+2025-11-28 15:37:14.841 | INFO     | backend.main:startup_event:190 -    Ctrl+G / Ctrl+R     → Iniciar grabación
+2025-11-28 15:37:14.843 | INFO     | backend.main:startup_event:191 -    Ctrl+Alt+I          → Grabar siguiente acción (click/tecla)
+2025-11-28 15:37:14.843 | INFO     | backend.main:startup_event:191 -    Ctrl+Alt+I          → Grabar siguiente acción (click/tecla)
+2025-11-28 15:37:14.843 | INFO     | backend.main:startup_event:192 -    Ctrl+Alt+M          → Grabar posición del ratón
+2025-11-28 15:37:14.843 | INFO     | backend.main:startup_event:192 -    Ctrl+Alt+M          → Grabar posición del ratón
+2025-11-28 15:37:14.844 | INFO     | backend.main:startup_event:193 -    Ctrl+F              → Detener grabación
+2025-11-28 15:37:14.844 | INFO     | backend.main:startup_event:193 -    Ctrl+F              → Detener grabación
+2025-11-28 15:37:14.844 | INFO     | backend.main:startup_event:194 -    Ctrl+Alt+B          → Iniciar bucle automático (Begin)
+2025-11-28 15:37:14.844 | INFO     | backend.main:startup_event:194 -    Ctrl+Alt+B          → Iniciar bucle automático (Begin)
+2025-11-28 15:37:14.846 | INFO     | backend.main:startup_event:195 -    Ctrl+Shift+F        → Detener reproducción del bucle
+2025-11-28 15:37:14.846 | INFO     | backend.main:startup_event:195 -    Ctrl+Shift+F        → Detener reproducción del bucle
+2025-11-28 15:37:21.056 | INFO     | backend.main:start_in_thread:160 - 🚀 Iniciando bucle automático con hotkey:
+2025-11-28 15:37:21.056 | INFO     | backend.main:start_in_thread:160 - 🚀 Iniciando bucle automático con hotkey:
+2025-11-28 15:37:21.057 | INFO     | backend.main:start_in_thread:161 -    - Grabación: ultima_grabacion
+2025-11-28 15:37:21.057 | INFO     | backend.main:start_in_thread:161 -    - Grabación: ultima_grabacion
+2025-11-28 15:37:21.058 | INFO     | backend.main:start_in_thread:162 -    - Total NHC: 3
+2025-11-28 15:37:21.058 | INFO     | backend.main:start_in_thread:162 -    - Total NHC: 3
+2025-11-28 15:37:21.060 | INFO     | backend.main:run_batch:395 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:37:21.060 | INFO     | backend.main:run_batch:395 - Iteración 1 / 3 → NHC 111
+2025-11-28 15:37:21.169 | DEBUG    | backend.main:run_batch:399 - NHC '111' copiado al portapapeles
+2025-11-28 15:37:21.169 | DEBUG    | backend.main:run_batch:399 - NHC '111' copiado al portapapeles
+2025-11-28 15:37:21.171 | INFO     | automation.player:play:47 - Ejecutando grabación 'ultima_grabacion'
+2025-11-28 15:37:21.171 | INFO     | automation.player:play:47 - Ejecutando grabación 'ultima_grabacion'
+2025-11-28 15:37:26.970 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: ultima_grabacion (modo manual)
+2025-11-28 15:37:26.970 | INFO     | automation.recorder:start:67 - 🎬 Grabación iniciada: ultima_grabacion (modo manual)
+2025-11-28 15:37:26.971 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:37:26.971 | INFO     | automation.recorder:start:68 - 💡 Usa Ctrl+Alt+I para grabar siguiente acción
+2025-11-28 15:37:26.972 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:37:26.972 | INFO     | automation.recorder:start:69 - 💡 Usa Ctrl+Alt+M para grabar posición del ratón
+2025-11-28 15:37:27.036 | WARNING  | backend.main:start_in_thread:117 - Ya hay una reproducción en curso
+2025-11-28 15:37:27.036 | WARNING  | backend.main:start_in_thread:117 - Ya hay una reproducción en curso
+2025-11-28 15:37:35.903 | INFO     | automation.recorder:stop:88 - Grabación detenida: ultima_grabacion
+2025-11-28 15:37:35.903 | INFO     | automation.recorder:stop:88 - Grabación detenida: ultima_grabacion
+2025-11-28 15:37:35.908 | INFO     | backend.main:_hotkey_stop_recording:94 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\ultima_grabacion.json
+2025-11-28 15:37:35.908 | INFO     | backend.main:_hotkey_stop_recording:94 - 💾 Grabación detenida con atajo y guardada en: C:\Users\tarod\Documents\GitHub\Automatizador-historias\data\recordings\ultima_grabacion.json
+2025-11-28 15:37:39.633 | WARNING  | backend.main:run_batch:393 - Reproducción detenida por el usuario en iteración 2
+2025-11-28 15:37:39.633 | WARNING  | backend.main:run_batch:393 - Reproducción detenida por el usuario en iteración 2
+2025-11-30 07:31:11.558 | INFO     | automation.hotkeys:stop:61 - HotkeyManager detenido
+2025-11-30 07:31:11.558 | INFO     | automation.hotkeys:stop:61 - HotkeyManager detenido
+2025-11-30 07:31:11.560 | INFO     | backend.main:shutdown_event:202 - Atajos de teclado deshabilitados
+2025-11-30 07:31:11.560 | INFO     | backend.main:shutdown_event:202 - Atajos de teclado deshabilitados

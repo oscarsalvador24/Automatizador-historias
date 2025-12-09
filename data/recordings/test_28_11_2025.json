@@ -1,0 +1,258 @@
+{
+  "name": "test 28_11_2025",
+  "created_at": 1764332458.541966,
+  "actions": [
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 1.531
+      },
+      "timestamp": 1764332460.0733333,
+      "id": "f5f2549133e748ee882bebd7e4ac7c01"
+    },
+    {
+      "type": "mouse_click",
+      "payload": {
+        "x": 1153,
+        "y": 247,
+        "button": "Button.left"
+      },
+      "timestamp": 1764332460.0733333,
+      "id": "e965b527895d47ceb41c2512841daa5a"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 4.487
+      },
+      "timestamp": 1764332464.5606978,
+      "id": "940fdb13887041c6b7dd878c649fde99"
+    },
+    {
+      "type": "keyboard",
+      "payload": {
+        "key": "Key.alt_l"
+      },
+      "timestamp": 1764332464.5606978,
+      "id": "ccd3aff639564faabeddbc0b77e9c365"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 0.128
+      },
+      "timestamp": 1764332464.6883688,
+      "id": "50fba26de4014045bebdd641fef179a7"
+    },
+    {
+      "type": "keyboard",
+      "payload": {
+        "key": "Key.tab"
+      },
+      "timestamp": 1764332464.6883688,
+      "id": "f6c3ad5de24a4c8b905210de3a64f823"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 3.917
+      },
+      "timestamp": 1764332468.6056771,
+      "id": "b2c094426c654b34947c0ff04f0dd29a"
+    },
+    {
+      "type": "mouse_click",
+      "payload": {
+        "x": 113,
+        "y": 319,
+        "button": "Button.left"
+      },
+      "timestamp": 1764332468.6056771,
+      "id": "db2ddd9eb9f6497995711409d09b7825"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 1.562
+      },
+      "timestamp": 1764332470.1681027,
+      "id": "f47d603a4e4d46128524eeed084e8f1e"
+    },
+    {
+      "type": "keyboard",
+      "payload": {
+        "key": "Key.ctrl_l"
+      },
+      "timestamp": 1764332470.1681027,
+      "id": "a287bbc67a5e4368ac73e031c7a13c7e"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 0.297
+      },
+      "timestamp": 1764332470.4652398,
+      "id": "b1f0f65de42144088a3ba1f31a2b478a"
+    },
+    {
+      "type": "keyboard",
+      "payload": {
+        "key": "\u0003"
+      },
+      "timestamp": 1764332470.4652398,
+      "id": "7d2b3936d72246be9c0881d1ae44dcfa"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 1.488
+      },
+      "timestamp": 1764332471.9529297,
+      "id": "b7f10374dd3349b598f7f246e352eaa3"
+    },
+    {
+      "type": "mouse_click",
+      "payload": {
+        "x": 1003,
+        "y": 689,
+        "button": "Button.left"
+      },
+      "timestamp": 1764332471.9529297,
+      "id": "7563315b59794a1ba4df03120b5d7b09"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 0.216
+      },
+      "timestamp": 1764332472.169035,
+      "id": "456732b7f2f84166858013e6855f50b3"
+    },
+    {
+      "type": "mouse_click",
+      "payload": {
+        "x": 1003,
+        "y": 689,
+        "button": "Button.left"
+      },
+      "timestamp": 1764332472.169035,
+      "id": "715dd847d51d47f6aa4107b5595a66e2"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 0.126
+      },
+      "timestamp": 1764332472.2945445,
+      "id": "6f9d2d5de4a0490385626d9292db4a41"
+    },
+    {
+      "type": "mouse_click",
+      "payload": {
+        "x": 1003,
+        "y": 689,
+        "button": "Button.left"
+      },
+      "timestamp": 1764332472.2945445,
+      "id": "9348002ad3fe43578ae3c52fde8dd3c4"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 0.379
+      },
+      "timestamp": 1764332472.67345,
+      "id": "05382d8dbf9740e6a6a87263d62ee328"
+    },
+    {
+      "type": "keyboard",
+      "payload": {
+        "key": "Key.ctrl_l"
+      },
+      "timestamp": 1764332472.67345,
+      "id": "0579685f786b477ba742d4cf90219800"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 0.175
+      },
+      "timestamp": 1764332472.848557,
+      "id": "e9477f677cb940a69ba0e2ba4c004d64"
+    },
+    {
+      "type": "keyboard",
+      "payload": {
+        "key": "\u0016"
+      },
+      "timestamp": 1764332472.848557,
+      "id": "244ce1fcbe6b4b05b41829d6a2519d0e"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 5.015
+      },
+      "timestamp": 1764332477.863575,
+      "id": "94ca73fe3f8d4b2fb062894787cc5111"
+    },
+    {
+      "type": "keyboard",
+      "payload": {
+        "key": "Key.alt_l"
+      },
+      "timestamp": 1764332477.863575,
+      "id": "46382e09bbdb4cc18aa889393b599221"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 0.07
+      },
+      "timestamp": 1764332477.9334052,
+      "id": "3cf8645ecfd9491da1e6d3911888f18d"
+    },
+    {
+      "type": "keyboard",
+      "payload": {
+        "key": "Key.tab"
+      },
+      "timestamp": 1764332477.9334052,
+      "id": "cf3c75d085f24316a1956ac7760e9a3e"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 0.905
+      },
+      "timestamp": 1764332478.8387706,
+      "id": "7cad650be4cc426291298972b55e87c5"
+    },
+    {
+      "type": "keyboard",
+      "payload": {
+        "key": "Key.tab"
+      },
+      "timestamp": 1764332478.8387706,
+      "id": "75c1e6e3e6eb4ae2b16f0c997b09948b"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 1.552
+      },
+      "timestamp": 1764332480.3904555,
+      "id": "e9abeb8165974954a7a58659f800cffb"
+    },
+    {
+      "type": "mouse_click",
+      "payload": {
+        "x": 253,
+        "y": 894,
+        "button": "Button.left"
+      },
+      "timestamp": 1764332480.3904555,
+      "id": "39c60276870741c5ab9ab3136a4ce5c8"
+    }
+  ]
+}

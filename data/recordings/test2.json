@@ -1,0 +1,74 @@
+{
+  "name": "test2",
+  "created_at": 1764340135.7364333,
+  "actions": [
+    {
+      "type": "mouse_move",
+      "payload": {
+        "x": 49,
+        "y": 275
+      },
+      "timestamp": 1764340140.1178548,
+      "id": "015bbd2948244d64af97bc5bd3eb101c"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 1.0
+      },
+      "timestamp": 1764340155.4276776,
+      "id": "e50362ad92fe43fcb05117ef3fad820e"
+    },
+    {
+      "type": "mouse_move",
+      "payload": {
+        "x": 1854,
+        "y": 277
+      },
+      "timestamp": 1764340142.5370827,
+      "id": "4cb7e71ca82642328004cc9e80986e21"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 1.0
+      },
+      "timestamp": 1764340158.157689,
+      "id": "84b0930497b9427f8d2869ce3453228e"
+    },
+    {
+      "type": "mouse_move",
+      "payload": {
+        "x": 35,
+        "y": 1108
+      },
+      "timestamp": 1764340145.6164804,
+      "id": "312540c58a7c48c59e7f1d9c67033b9a"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 1.0
+      },
+      "timestamp": 1764340160.1293364,
+      "id": "a712c38f782f4ad8b36783a0b40777cd"
+    },
+    {
+      "type": "mouse_move",
+      "payload": {
+        "x": 1868,
+        "y": 1122
+      },
+      "timestamp": 1764340148.785419,
+      "id": "2cb5bc9c2504478dbf857c1b1f058577"
+    },
+    {
+      "type": "delay",
+      "payload": {
+        "seconds": 1.0
+      },
+      "timestamp": 1764340161.7527056,
+      "id": "257129a155274aeeb04c8737dda294f2"
+    }
+  ]
+}

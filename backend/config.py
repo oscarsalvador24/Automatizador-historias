@@ -35,7 +35,7 @@ EXCEL_EXPECTED_COLUMN = "NHC"
 
 # Tiempos de espera (segundos)
 DEFAULT_CLICK_DELAY = 0.15
-DEFAULT_MOVE_DURATION = 0.12
+DEFAULT_MOVE_DURATION = 0.0  # Movimiento instantáneo
 DEFAULT_STEP_TIMEOUT = 15.0
 
 # Clave para buscar placeholders que se sustituyen por los valores del Excel
